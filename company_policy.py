@@ -1,4 +1,4 @@
-# this project logic is same as 'mini_project.py' 
+
 from google import genai
 import numpy as np 
 
