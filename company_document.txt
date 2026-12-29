@@ -1,0 +1,405 @@
+
+company_document = """
+COMPANY PROFILE AND EMPLOYEE HANDBOOK
+Company Name: Nexora Technologies Pvt. Ltd.
+Industry: Information Technology and Software Services
+Head Office: Bengaluru, Karnataka, India
+Established: 2018
+Employee Strength: 450+
+Working Days: Monday to Friday
+Working Hours: 9:30 AM to 6:30 PM
+
+==================================================
+1. COMPANY OVERVIEW
+==================================================
+
+Nexora Technologies Pvt. Ltd. is an Indian technology
+company providing software development, data analytics,
+artificial intelligence, cloud computing, and IT
+consulting services.
+
+The company works with clients from banking, healthcare,
+education, retail, and manufacturing industries.
+
+Its primary objective is to help businesses automate
+operations, improve decision-making, and reduce
+operational costs through technology.
+
+The company has offices in Bengaluru, Pune, Hyderabad,
+and Noida.
+
+The Bengaluru office is the company's headquarters.
+
+==================================================
+2. DEPARTMENTS AND EMPLOYEES
+==================================================
+
+The company has the following departments:
+
+1. Human Resources
+2. Data Science and Artificial Intelligence
+3. Software Development
+4. Business Development
+5. Finance and Accounting
+6. Marketing
+7. Customer Support
+8. Quality Assurance
+
+The Data Science department consists of 65 employees.
+
+The Software Development department consists of
+120 employees.
+
+The Customer Support department consists of 80 employees.
+
+The Human Resources department consists of 15 employees.
+
+The Finance department consists of 20 employees.
+
+Each department is managed by a department head who
+reports to the Chief Operating Officer.
+
+==================================================
+3. WORKING HOURS AND ATTENDANCE POLICY
+==================================================
+
+The standard working schedule is Monday to Friday.
+
+Employees are expected to work from 9:30 AM to 6:30 PM.
+
+The company provides a one-hour lunch break between
+12:30 PM and 2:00 PM.
+
+Employees must maintain at least 8 hours of productive
+working time every working day.
+
+Employees can work remotely for two days per week,
+subject to approval from their reporting manager.
+
+Attendance is recorded through the company's internal
+HR management portal.
+
+Employees must inform their reporting manager if they
+are unable to attend work.
+
+Repeated late arrivals may result in a formal warning.
+
+Employees arriving more than 15 minutes late without
+prior approval are marked as late.
+
+==================================================
+4. LEAVE POLICY
+==================================================
+
+All full-time employees are eligible for the following
+annual leave benefits:
+
+Casual Leave: 12 days per year.
+Sick Leave: 10 days per year.
+Earned Leave: 15 days per year.
+Public Holidays: 10 days per year.
+
+Employees must apply for planned leave at least
+three working days in advance.
+
+For emergency or medical leave, employees should
+inform their reporting manager as soon as possible.
+
+Earned leave can be carried forward up to a maximum
+of 30 days.
+
+Casual leave cannot be carried forward to the next year.
+
+Unused sick leave expires at the end of the calendar year.
+
+Employees on probation are eligible for leave according
+to their employment agreement.
+
+==================================================
+5. SALARY AND PAYMENT POLICY
+==================================================
+
+Employee salaries are transferred directly to their
+registered bank accounts.
+
+Salary payments are processed on the last working day
+of every month.
+
+If the last working day falls on a public holiday,
+salary is processed on the preceding working day.
+
+The salary structure may include:
+
+Basic Salary
+House Rent Allowance
+Special Allowance
+Performance Bonus
+Provident Fund Contributions
+
+Salary revisions are generally conducted annually
+during the April performance review cycle.
+
+Salary increments depend on individual performance,
+department budgets, and company business performance.
+
+Employees can download salary slips from the HR portal.
+
+Salary-related questions should be directed to
+payroll@nexoratech.example.
+
+==================================================
+6. RECRUITMENT AND INTERVIEW PROCESS
+==================================================
+
+Nexora Technologies recruits fresh graduates and
+experienced professionals.
+
+The recruitment process generally includes:
+
+Round 1: Resume Screening
+Round 2: Technical Assessment
+Round 3: Technical Interview
+Round 4: HR Interview
+Round 5: Final Selection
+
+For Data Science positions, candidates may be assessed
+on Python, SQL, statistics, machine learning,
+data preprocessing, and problem-solving.
+
+For Software Development positions, candidates may
+be assessed on programming, data structures,
+algorithms, databases, and software engineering.
+
+Fresh graduates applying for entry-level positions
+are not required to have previous professional
+experience unless specified in the job description.
+
+Selected candidates receive an offer letter through
+their registered email address.
+
+The standard background verification process begins
+after offer acceptance.
+
+==================================================
+7. INTERNSHIP POLICY
+==================================================
+
+The company offers internships in Data Science,
+Software Development, Digital Marketing, and
+Business Development.
+
+The standard internship duration is three to six months.
+
+Data Science interns work on practical projects
+involving data collection, cleaning, visualization,
+machine learning, and model evaluation.
+
+Software Development interns contribute to application
+development, API integration, testing, and debugging.
+
+Interns receive a monthly stipend depending on their
+role, technical skills, and internship agreement.
+
+The typical Data Science internship stipend ranges
+from INR 10,000 to INR 20,000 per month.
+
+Interns who successfully complete their internship
+receive an internship completion certificate.
+
+High-performing interns may be considered for
+full-time employment opportunities.
+
+==================================================
+8. PERFORMANCE APPRAISAL
+==================================================
+
+Employee performance is reviewed twice a year.
+
+The first performance review takes place in April.
+
+The second performance review takes place in October.
+
+Performance is evaluated using the following criteria:
+
+1. Quality of work
+2. Productivity
+3. Technical skills
+4. Communication
+5. Team collaboration
+6. Problem-solving ability
+7. Achievement of assigned targets
+
+Managers conduct one-to-one performance discussions
+with their team members.
+
+Employees who consistently exceed expectations may
+receive performance bonuses or promotions.
+
+Employees who fail to meet performance expectations
+may be assigned an improvement plan.
+
+==================================================
+9. CUSTOMER SUPPORT POLICY
+==================================================
+
+The Customer Support department operates from
+Monday to Saturday.
+
+Customer support working hours are 9:00 AM to 7:00 PM.
+
+Customers can contact the support team through:
+
+Email: support@nexoratech.example
+Phone: +91-80-4000-5000
+Website: www.nexoratech.example
+
+Customer complaints are classified into three levels.
+
+Priority 1: Critical technical issues.
+Expected initial response: 2 hours.
+
+Priority 2: Major service interruptions.
+Expected initial response: 6 hours.
+
+Priority 3: General queries and minor issues.
+Expected initial response: 24 hours.
+
+The support team must maintain professional
+communication with all customers.
+
+==================================================
+10. REFUND AND CANCELLATION POLICY
+==================================================
+
+Customers purchasing eligible software subscriptions
+can request a refund within seven calendar days
+of the original purchase.
+
+Refund requests must be submitted through the
+official customer support portal.
+
+Customers must provide their registered email address,
+transaction ID, purchase date, and reason for refund.
+
+Refund requests are reviewed by the billing department.
+
+Approved refunds are generally processed within
+five to seven business days.
+
+Refunds are credited to the original payment method.
+
+Payments made through third-party payment gateways
+may require additional processing time.
+
+Annual enterprise contracts are governed by the
+individual contractual refund terms.
+
+Free trial subscriptions are not eligible for refunds.
+
+==================================================
+11. TRAINING AND DEVELOPMENT
+==================================================
+
+Nexora Technologies encourages employees to improve
+their technical and professional skills.
+
+The company provides internal training programs
+covering the following topics:
+
+Python Programming
+SQL and Database Management
+Machine Learning
+Deep Learning
+Generative AI
+Cloud Computing
+Communication Skills
+Project Management
+
+Employees can request reimbursement for approved
+external certification programs.
+
+The maximum annual training reimbursement is
+INR 15,000 per employee.
+
+Reimbursement requires prior approval from the
+department head and Human Resources.
+
+==================================================
+12. DATA SECURITY AND CONFIDENTIALITY
+==================================================
+
+Employees must protect confidential company
+information and customer data.
+
+Company information must not be shared with
+unauthorized individuals.
+
+Employees must use company-approved software
+for official business activities.
+
+Passwords must not be shared with colleagues.
+
+Employees must immediately report suspected
+security incidents to the IT department.
+
+Customer information must be handled according
+to applicable data protection requirements.
+
+Employees must sign a confidentiality agreement
+during onboarding.
+
+==================================================
+13. RESIGNATION AND NOTICE PERIOD
+==================================================
+
+Employees who wish to resign must submit a formal
+resignation request through the HR portal.
+
+The standard notice period for permanent employees
+is 60 calendar days.
+
+Employees serving probation have a notice period
+of 30 calendar days.
+
+Notice period requirements may differ depending
+on the employment agreement.
+
+Employees must complete the handover process
+before their final working day.
+
+Final settlement is generally processed within
+45 days after the employee's last working day,
+subject to clearance and applicable company policies.
+
+==================================================
+14. COMPANY CONTACT INFORMATION
+==================================================
+
+Company Name: Nexora Technologies Pvt. Ltd.
+
+Head Office:
+Electronic City, Bengaluru,
+Karnataka, India.
+
+Human Resources:
+hr@nexoratech.example
+
+Recruitment:
+careers@nexoratech.example
+
+Customer Support:
+support@nexoratech.example
+
+Payroll:
+payroll@nexoratech.example
+
+Working Days:
+Monday to Friday.
+
+Official Website:
+www.nexoratech.example
+
+==================================================
+END OF DOCUMENT
+==================================================
+"""
